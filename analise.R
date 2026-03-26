@@ -5,7 +5,7 @@
 #Linha de código 
 
 x <- c(2, 4, 6, 8, 10)
-mean(x)
+sum(x)
 
 #Nova linha de código 
 
